@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c060dacbb7cb6484a925bf8ead840477, type: 3}
+  m_Name: Mage Data
+  m_EditorClassIdentifier: 
+  enemyName: Mage
+  health: 25
+  enemyPrefab: {fileID: 5836264311865333677, guid: 6f06735f2e7ca5f4dbad4c5c9d74a36f, type: 3}
